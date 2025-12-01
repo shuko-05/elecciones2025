@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elecciones Municipales Escolares 2025</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #4a90e2, #50c878);
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            color: white;
+            padding-top: 40px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .logo {
+            width: 180px;
+            animation: zoomIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-top: 10px;
+            animation: float 3s infinite ease-in-out;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        p {
+            font-size: 22px;
+            margin-top: -10px;
+            opacity: 0.9;
+        }
+
+        .btn-votar {
+            background: #ffffff;
+            color: #4a90e2;
+            font-size: 22px;
+            padding: 15px 30px;
+            border-radius: 35px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 40px;
+            transition: 0.3s;
+            animation: fadeInUp 2s ease-in-out;
+        }
+
+        .btn-votar:hover {
+            background: #ffeb3b;
+            transform: scale(1.1);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(-20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(40px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -100px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            animation: rise 10s infinite ease-in;
+        }
+        @keyframes rise {
+            0% { transform: translateY(0) scale(0.8); }
+            100% { transform: translateY(-1200px) scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="/imagenes/logo de colegio.png" alt="Logo del Colegio" class="logo">
+
+        <h1>Bienvenidos a las Elecciones Municipales Escolares 2025</h1>
+        <p>Nivel: Primaria</p>
+
+        <a class="btn-votar" href="https://bit.ly/4om1FhC">
+            Click para votar
+        </a>
+    </div>
+
+    <script>
+        for (let i = 0; i < 20; i++) {
+            let bubble = document.createElement("div");
+            let size = Math.random() * 80 + 20;
+            bubble.classList.add("bubble");
+            bubble.style.width = size + "px";
+            bubble.style.height = size + "px";
+            bubble.style.left = Math.random() * 100 + "vw";
+            bubble.style.animationDuration = (Math.random() * 5 + 5) + "s";
+            document.body.appendChild(bubble);
+        }
+    </script>
+
+</body>
+</html>
+
